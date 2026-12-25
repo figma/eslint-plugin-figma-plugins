@@ -63,7 +63,7 @@ export const banDeprecatedSyncPropSetters = createPluginRule({
   name: 'ban-deprecated-sync-prop-setters',
   meta: {
     docs: {
-      description: 'Ban use of deprecated synchronous property getters',
+      description: 'Ban use of deprecated synchronous property setters',
     },
     fixable: 'code',
     messages: {

@@ -1,4 +1,4 @@
-# Ban use of deprecated synchronous property getters (`@figma/figma-plugins/ban-deprecated-sync-prop-setters`)
+# Ban use of deprecated synchronous property setters (`@figma/figma-plugins/ban-deprecated-sync-prop-setters`)
 
 💼 This rule is enabled in the following configs: 👍 `recommended`, 🔦 `recommended-problems-only`.
 
